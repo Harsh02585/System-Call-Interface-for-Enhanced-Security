@@ -1,0 +1,12 @@
+{
+    "admin": {
+        "password": "240be518fabd2724ddb6f04eeb1da5967448d7e831c08c8fa822809f74c720a9",
+        "role": "admin",
+        "last_login": "2026-04-20T02:29:49.582320"
+    },
+    "user1": {
+        "password": "0a041b9462caa4a31bac3567e0b6e6fd9100787db2ab433d96f6d178cabfce90",
+        "role": "user",
+        "last_login": "2026-04-20T02:29:38.705368"
+    }
+}
